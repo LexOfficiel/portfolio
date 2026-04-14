@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Lex — Développeur spécialisé FiveM, React & TypeScript. Scripts sur mesure, frameworks modulaires et interfaces immersives pour serveurs RP.">
+<meta property="og:title" content="Lex — Développeur FiveM, React & TypeScript">
+<meta property="og:description" content="Scripts sur mesure, frameworks modulaires et interfaces immersives pour serveurs RP.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="fleeca.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Lex — Développeur FiveM, React & TypeScript">
+<meta name="twitter:description" content="Scripts sur mesure, frameworks modulaires et interfaces immersives pour serveurs RP.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+<title>Lex — Développeur FiveM, React & TypeScript | Portfolio</title>
+<link rel="preload" as="image" href="header.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a href="#projets" class="skip-link">Aller au contenu principal</a>
+
+<!-- BG GLOWS -->
+<div class="bg-glow bg-glow-1"></div>
+<div class="bg-glow bg-glow-2"></div>
+<div class="bg-glow bg-glow-3"></div>
+
+<!-- NAV -->
+<nav id="navbar" aria-label="Navigation principale">
+  <div class="nav-inner">
+    <div class="nav-logo">Lex<span>.</span></div>
+    <ul class="nav-links">
+      <li><a href="#projets">Projets</a></li>
+      <li><a href="#methode">Méthode</a></li>
+      <li><a href="#avis">Avis</a></li>
+    </ul>
+    <a href="#contact" class="nav-cta">Me contacter</a>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="mobileMenu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<nav aria-label="Menu mobile">
+  <ul class="mobile-menu" id="mobileMenu">
+    <li><a href="#projets">Projets</a></li>
+    <li><a href="#methode">Méthode</a></li>
+    <li><a href="#avis">Avis</a></li>
+    <li><a href="#contact">Me contacter</a></li>
+  </ul>
+</nav>
+
+<main>
+
+<!-- HERO -->
+<section class="hero" aria-label="Présentation">
+  <div class="hero-bg"></div>
+  <div class="hero-gradient"></div>
+
+  <div class="hero-content">
+    <div class="hero-tag">La seule limite ? Votre imagination</div>
+    <h1>Je crée des expériences<br>qui <span class="accent">marquent.</span></h1>
+    <p class="hero-sub">Scripts sur mesure, interfaces personnalisées, systèmes pensés pour votre serveur — chaque projet est unique, chaque ligne de code est la vôtre.</p>
+    <div class="hero-actions">
+      <a href="#projets" class="btn-hero">Voir les projets</a>
+      <a href="#contact" class="btn-ghost">Discuter d'un projet <span class="arrow">→</span></a>
+    </div>
+    <div class="hero-stats">
+      <div>
+        <div class="hero-stat-num">15+</div>
+        <div class="hero-stat-label">Projets livrés</div>
+      </div>
+      <div>
+        <div class="hero-stat-num">100%</div>
+        <div class="hero-stat-label">Clients satisfaits</div>
+      </div>
+      <div>
+        <div class="hero-stat-num">12+</div>
+        <div class="hero-stat-label">Stack</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS BENTO -->
+<section class="bento-section" id="projets">
+  <div class="container">
+    <div class="section-head">
+      <h2>Projets</h2>
+      <p>Sélection de travaux récents</p>
+    </div>
+
+    <div class="bento-top">
+      <div class="bento-col-left">
+        <div class="bento-card featured reveal">
+          <a href="https://www.youtube.com/watch?v=l2xRvuLkkNs" target="_blank" rel="noopener noreferrer" class="featured-video-link">
+            <img src="fleeca.png" alt="Aperçu Fleeca Bank" class="featured-img" loading="lazy" width="800" height="450">
+            <div class="play-btn">▶</div>
+          </a>
+          <div class="featured-body">
+            <div>
+              <div class="card-badge">Interface Bancaire</div>
+              <h3 class="card-title">Fleeca Bank</h3>
+              <p class="card-desc">Le système bancaire nouvelle génération pour FiveM. Cartes physiques, code PIN, opposition instantanée, comptes entreprise et permissions granulaires.</p>
+              <details class="card-details">
+                <summary>Voir toutes les fonctionnalités</summary>
+                <div class="card-details-content">
+                  <div class="detail-block">
+                    <h4>Cartes bancaires physiques</h4>
+                    <p>Chaque joueur possède sa vraie carte bleue. La carte est directement un item dans votre inventaire : vous pouvez la donner, la perdre, vous la faire voler, la prêter à un proche…</p>
+                    <p>Votre carte est perdue ? Rendez-vous en agence pour en faire refaire une nouvelle. Volée ? Faites opposition depuis l'application, la carte devient inutilisable instantanément.</p>
+                  </div>
+                  <div class="detail-block">
+                    <h4>Code PIN & Sécurité</h4>
+                    <p>Chaque carte est protégée par un code PIN à 6 chiffres. Connexion sécurisée depuis n'importe quel distributeur. Déconnexion automatique après inactivité.</p>
+                    <p>Votre argent est réellement à vous, personne ne peut y toucher sans votre accord.</p>
+                  </div>
+                  <div class="detail-block">
+                    <h4>Gestion de compte complète</h4>
+                    <ul>
+                      <li>Déposer votre argent liquide en toute sécurité</li>
+                      <li>Retirer du cash depuis n'importe quel distributeur</li>
+                      <li>Transférer de l'argent vers un autre compte via IBAN</li>
+                      <li>Consulter l'intégralité de votre historique</li>
+                      <li>Voir en temps réel votre solde, entrées et sorties</li>
+                    </ul>
+                  </div>
+                  <div class="detail-block">
+                    <h4>Comptes personnels & entreprise</h4>
+                    <ul>
+                      <li>Compte personnel — votre argent, votre carte, votre PIN</li>
+                      <li>Compte société — pour les patrons (taxi, pizzeria, dynasty, etc.)</li>
+                    </ul>
+                    <p>Le patron peut créer des cartes secondaires pour ses employés avec des permissions personnalisées : qui peut déposer, retirer, virer, avec quelles limites journalières.</p>
+                  </div>
+                  <div class="detail-block">
+                    <h4>Cartes multiples & permissions</h4>
+                    <p>Carte patron tous droits, carte comptable virements uniquement, carte employé retrait limité. Chaque carte traçable individuellement. Désactivation en un clic.</p>
+                  </div>
+                  <div class="detail-block">
+                    <h4>Limites journalières</h4>
+                    <ul>
+                      <li>Limite de retrait journalière</li>
+                      <li>Limite de virement journalière</li>
+                      <li>Plafonds par opération</li>
+                    </ul>
+                    <p>Votre argent est protégé même en cas de problème.</p>
+                  </div>
+                </div>
+              </details>
+              <div class="card-stack">
+                <span>Lua</span><span>FiveM</span>
+              </div>
+            </div>
+            <div class="card-footer">
+              <div class="card-status"><span class="dot"></span> En cours</div>
+              <div class="card-arrow">↗</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="bento-col-right">
+        <div class="bento-card featured reveal" style="flex: 1;">
+          <div class="featured-img-placeholder" style="background: linear-gradient(135deg, #2d1b4e 0%, #1a1145 100%);">Screenshot Lexify</div>
+          <div class="featured-body">
+            <div>
+              <div class="card-badge">UI/UX</div>
+              <h3 class="card-title">Lexify</h3>
+              <p class="card-desc">Streaming musical in-game. UI immersive intégrée au HUD, playlists, contrôles RP.</p>
+              <div class="card-stack">
+                <span>NUI</span><span>React</span><span>FiveM</span>
+              </div>
+            </div>
+            <div class="card-footer">
+              <div class="card-status"><span class="dot"></span> 2025</div>
+              <div class="card-arrow">↗</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="bento-card reveal bento-wide" style="margin-top: 1rem;">
+      <div class="nova-grid">
+        <div>
+          <div class="card-badge card-badge-accent">Produit</div>
+          <h3 class="card-title card-title-lg">Nova</h3>
+          <p class="card-desc">Plateforme de tutorat adaptatif pour Terminale et L1. Moteur bayésien de compétences avec déclin temporel, pipeline multi-agent Builder→Critic, double orchestration LLM locale et cloud.</p>
+          <div class="card-stack">
+            <span>React</span><span>TypeScript</span><span>Supabase</span><span>pgvector</span><span>Express</span><span>Bayesian</span>
+          </div>
+        </div>
+        <div class="nova-footer">
+          <div class="card-footer card-footer-end">
+            <div class="card-status card-status-mr"><span class="dot"></span> En cours</div>
+            <div class="card-arrow">↗</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="section-accent-bar"></div>
+
+<!-- APPROACH -->
+<section class="approach-section" id="methode">
+  <video class="approach-video" autoplay muted loop playsinline preload="metadata">
+    <source src="video.mp4" type="video/mp4">
+    Votre navigateur ne supporte pas la lecture vidéo.
+  </video>
+  <div class="approach-overlay"></div>
+
+  <div class="container">
+    <div class="why-section reveal">
+      <h2 class="why-title">Pourquoi <span>Lex</span> ?</h2>
+      <p class="why-subtitle">Du professionnalisme, un suivi réel, et des projets qui tournent encore aujourd'hui.</p>
+    </div>
+
+    <div class="why-grid">
+      <div class="why-card reveal">
+        <div class="why-number">15+</div>
+        <div class="why-label">projets livrés, zéro abandon</div>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-number">∞</div>
+        <div class="why-label">suivi long terme sur chaque projet</div>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-number">0</div>
+        <div class="why-label">client mécontent à ce jour</div>
+      </div>
+    </div>
+
+    <div class="why-statements">
+      <div class="why-statement reveal">
+        <div class="why-line"></div>
+        <p>Chaque projet est pensé autour de ton serveur, ta communauté et tes besoins.</p>
+      </div>
+      <div class="why-statement reveal">
+        <div class="why-line"></div>
+        <p>Communication transparente, livrables réguliers, retours pris en compte. Tu sais toujours où en est ton projet.</p>
+      </div>
+      <div class="why-statement reveal">
+        <div class="why-line"></div>
+        <p>Des serveurs 200+ joueurs tournent encore aujourd'hui sur mon code. Ce que je construis, ça dure.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="section-accent-bar"></div>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials-section" id="avis">
+  <div class="container">
+    <div class="section-head">
+      <h2>Avis clients</h2>
+    </div>
+
+    <div class="testimonial-cards">
+      <div class="t-card accent reveal">
+        <div>
+          <div class="t-stars">★★★★★</div>
+          <blockquote>On cherchait un dev qui comprenne les contraintes d'un serveur RP à forte affluence. Le framework est solide, documenté, extensible. Rare dans l'éco FiveM.</blockquote>
+        </div>
+        <div>
+          <div class="t-author">Thomas R.</div>
+          <div class="t-role">Fondateur serveur RP — 200+ joueurs</div>
+        </div>
+      </div>
+
+      <div class="t-card reveal">
+        <div>
+          <div class="t-stars">★★★★★</div>
+          <blockquote>Travail propre, comm' claire, zéro mauvaise surprise. Le dashboard admin nous fait gagner un temps considérable.</blockquote>
+        </div>
+        <div>
+          <div class="t-author">Maxime D.</div>
+          <div class="t-role">Administrateur GLife</div>
+        </div>
+      </div>
+
+      <div class="t-card reveal">
+        <div>
+          <div class="t-stars">★★★★★</div>
+          <blockquote>L'UI de Lexify a changé l'ambiance du serveur. Les joueurs l'ont adoptée direct — le design était pensé pour eux, pas pour le dev.</blockquote>
+        </div>
+        <div>
+          <div class="t-author">Léa M.</div>
+          <div class="t-role">Community Manager</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="section-accent-bar"></div>
+
+<!-- CONTACT -->
+<section class="contact-section" id="contact">
+  <div class="container">
+    <div class="contact-box reveal">
+      <div class="contact-tag">Contact</div>
+      <h2>Un projet en tête ?</h2>
+      <p>Dispo pour des missions dev, de l'architecture technique, ou du conseil.</p>
+      <div class="contact-btns">
+        <a href="mailto:lexofficiel.fivem@gmail.com" class="contact-btn primary">
+          <svg class="contact-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M20 18h-2V9.25L12 13 6 9.25V18H4V6h1.2l6.8 4.25L18.8 6H20v12zM20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2z"/></svg>
+          lexofficiel.fivem@gmail.com
+        </a>
+        <a href="https://github.com/LexOfficiel" target="_blank" rel="noopener noreferrer" class="contact-btn">
+          <svg class="contact-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+          GitHub
+        </a>
+        <a href="https://discord.gg/" target="_blank" rel="noopener noreferrer" class="contact-btn">
+          <svg class="contact-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M20.317 4.37a19.791 19.791 0 00-4.885-1.515.074.074 0 00-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 00-5.487 0 12.64 12.64 0 00-.617-1.25.077.077 0 00-.079-.037A19.736 19.736 0 003.677 4.37a.07.07 0 00-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 00.031.057 19.9 19.9 0 005.993 3.03.078.078 0 00.084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 00-.041-.106 13.107 13.107 0 01-1.872-.892.077.077 0 01-.008-.128 10.2 10.2 0 00.372-.292.074.074 0 01.077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 01.078.01c.12.098.246.198.373.292a.077.077 0 01-.006.127 12.299 12.299 0 01-1.873.892.077.077 0 00-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 00.084.028 19.839 19.839 0 006.002-3.03.077.077 0 00.032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 00-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.947 2.418-2.157 2.418z"/></svg>
+          Discord
+        </a>
+      </div>
+      <div class="contact-footer-note">Réponse sous 24h en général</div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>© 2026 Lex — France</footer>
+
+<script src="script.js" defer></script>
+
+</body>
+</html>
